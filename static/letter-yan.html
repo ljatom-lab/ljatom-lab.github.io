@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="day" data-size="md" data-font="kai">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="严老师，想来这会儿，你已经在去机场的路上了。—— 山南临别短札。" />
+  <meta property="og:title" content="致严老师 · 山南临别短札" />
+  <meta property="og:description" content="此去山高水远，很高兴这十三年在山南的日子里，有三年与你共事。" />
+  <title>致严老师 · 山南临别短札</title>
+
+  <!-- 霞鹜文楷屏幕阅读版：jsDelivr 优先，BootCDN 自动兜底 -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://cdn.bootcdn.net" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaigbscreen.css"
+    onerror="this.onerror=null;this.href='https://cdn.bootcdn.net/ajax/libs/lxgw-wenkai-screen-webfont/1.7.0/style.min.css';"
+  />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('letter_yan_theme') || localStorage.getItem('letter2026_v2_theme');
+        if (t === 'night' || t === 'day') document.documentElement.setAttribute('data-theme', t);
+        var s = localStorage.getItem('letter_yan_size') || localStorage.getItem('letter2026_v2_size');
+        if (s === 'sm' || s === 'md' || s === 'lg') document.documentElement.setAttribute('data-size', s);
+        var f = localStorage.getItem('letter_yan_font');
+        if (f === 'kai' || f === 'song') {
+          document.documentElement.setAttribute('data-font', f);
+          if (f === 'song') {
+            var l = document.createElement('link');
+            l.rel = 'stylesheet';
+            l.id = 'noto-serif-link';
+            l.href = 'https://fonts.loli.net/css2?family=Noto+Serif+SC:wght@400;600&display=swap';
+            document.head.appendChild(l);
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <style>
+    :root {
+      /* 午后纸感 · 山南冬日四雅色 */
+      --bg-outer: #EDE8DC;
+      --bg-paper: #FAF7F0;
+      --paper-border: rgba(139, 125, 102, 0.18);
+      --paper-shadow:
+        0 1px 3px rgba(68, 56, 40, 0.045),
+        0 22px 62px rgba(68, 56, 40, 0.085);
+
+      /* 正文松烟墨 */
+      --ink: #2F2C27;
+      --ink-strong: #1E1C19;
+      --ink-soft: #5E574D;
+      --ink-muted: #8E8678;
+      --ink-faint: rgba(142, 134, 120, 0.28);
+
+      /* 四重矿物雅色：青黛松绿 · 秋茶暖褐 · 高原晴蓝 · 晚霞赭红 */
+      --pine: #234E46;
+      --sepia: #7E5233;
+      --slate: #466785;
+      --cinnabar: #B2503A;
+      --warm-accent: #AE8054;
+      --sun-blush: #E4B57E;
+
+      /* 柔和底色层次 */
+      --pine-wash: rgba(35, 78, 70, 0.045);
+      --sepia-wash: rgba(126, 82, 51, 0.052);
+      --sunlit-wash: rgba(228, 181, 126, 0.26);
+      --slate-glow: rgba(70, 103, 133, 0.20);
+
+      --dock-bg: rgba(250, 247, 240, 0.90);
+      --dock-border: rgba(139, 125, 102, 0.22);
+      --dock-shadow: 0 8px 28px rgba(44, 41, 37, 0.09);
+
+      --grain-opacity: 0.032;
+
+      --font-kai: "LXGW WenKai Screen", "LXGW WenKai", "Kaiti SC", "STKaiti", "BiauKai", "KaiTi", serif;
+      --font-song: "Noto Serif SC", "Songti SC", "STSong", "Source Han Serif SC", serif;
+      --font-body: var(--font-kai);
+      --font-latin: "Georgia", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+
+      --font-size: 18px;
+      --line-height: 2.02;
+      --para-gap: 1.46em;
+    }
+
+    html[data-font="song"] {
+      --font-body: var(--font-song);
+    }
+
+    html[data-theme="night"] {
+      /* 深夜暖灯 · 柔化四雅夜光色 */
+      --bg-outer: #131210;
+      --bg-paper: #1B1917;
+      --paper-border: rgba(220, 206, 184, 0.09);
+      --paper-shadow:
+        0 2px 10px rgba(0, 0, 0, 0.35),
+        0 24px 64px rgba(0, 0, 0, 0.48);
+
+      --ink: #DDD6C8;
+      --ink-strong: #F0EAE0;
+      --ink-soft: #ABA293;
+      --ink-muted: #787165;
+      --ink-faint: rgba(167, 158, 143, 0.22);
+
+      --pine: #8BB8AE;
+      --sepia: #D2AE86;
+      --slate: #86ABD0;
+      --cinnabar: #D47B65;
+      --warm-accent: #C2A076;
+      --sun-blush: #B88B5A;
+
+      --pine-wash: rgba(139, 184, 174, 0.068);
+      --sepia-wash: rgba(210, 174, 134, 0.062);
+      --sunlit-wash: rgba(194, 160, 118, 0.16);
+      --slate-glow: rgba(134, 171, 208, 0.26);
+
+      --dock-bg: rgba(31, 29, 26, 0.88);
+      --dock-border: rgba(220, 206, 184, 0.14);
+      --dock-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+
+      --grain-opacity: 0.022;
+    }
+
+    html[data-size="sm"] { --font-size: 16.5px; --line-height: 1.98; }
+    html[data-size="md"] { --font-size: 18px;   --line-height: 2.02; }
+    html[data-size="lg"] { --font-size: 20px;   --line-height: 2.06; }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      background-color: var(--bg-outer);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background-color: var(--bg-outer);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      letter-spacing: 0.032em;
+      font-kerning: normal;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition: background-color 0.38s ease, color 0.38s ease;
+    }
+
+    ::selection {
+      background: var(--slate-glow);
+      color: var(--ink-strong);
+    }
+
+    /* 宣纸微肌理 */
+    .paper-grain {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 90;
+      opacity: var(--grain-opacity);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+    }
+
+    /* 顶部极细渐变阅读进度条（青黛 → 晴蓝 → 赭红微光） */
+    .reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2.2px;
+      z-index: 120;
+      pointer-events: none;
+    }
+    .reading-progress__bar {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--pine), var(--slate) 62%, var(--cinnabar));
+      transition: width 0.08s linear;
+      opacity: 0.86;
+    }
+
+    /* 纸面主容器 */
+    .page-stage {
+      padding: 44px 20px 112px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .letter-sheet {
+      position: relative;
+      width: 100%;
+      max-width: 724px;
+      background-color: var(--bg-paper);
+      background-image:
+        radial-gradient(ellipse at 78% 6%, rgba(235, 198, 152, 0.22), transparent 46%),
+        radial-gradient(ellipse at 18% 92%, rgba(70, 103, 133, 0.06), transparent 48%);
+      border: 1px solid var(--paper-border);
+      border-radius: 3px;
+      box-shadow: var(--paper-shadow);
+      padding: 74px 74px 82px;
+      transition: background-color 0.38s ease, border-color 0.38s ease, box-shadow 0.38s ease;
+    }
+
+    html[data-theme="night"] .letter-sheet {
+      background-image:
+        radial-gradient(ellipse at 76% 6%, rgba(194, 152, 104, 0.055), transparent 45%),
+        radial-gradient(ellipse at 20% 92%, rgba(134, 171, 208, 0.035), transparent 48%);
+    }
+
+    /* 笺纸内框细线 */
+    .letter-sheet::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px solid var(--paper-border);
+      opacity: 0.56;
+      pointer-events: none;
+      border-radius: 1px;
+    }
+
+    /* 顶部极淡色带呼应宣纸装帧 */
+    .letter-sheet::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--pine) 24%, var(--warm-accent) 62%, transparent);
+      opacity: 0.32;
+      pointer-events: none;
+      border-radius: 3px 3px 0 0;
+    }
+
+    /* 信笺抬头 */
+    .letter-cover {
+      text-align: center;
+      padding: 6px 0 30px;
+      margin-bottom: 24px;
+    }
+
+    .cover-stem {
+      display: block;
+      width: 1px;
+      height: 30px;
+      margin: 0 auto 20px;
+      background: linear-gradient(to bottom, transparent, var(--cinnabar));
+      opacity: 0.52;
+    }
+
+    .cover-eyebrow {
+      margin: 0 0 14px;
+      font-family: var(--font-kai);
+      font-size: 13px;
+      letter-spacing: 0.36em;
+      text-indent: 0.36em;
+      color: var(--sepia);
+    }
+
+    .cover-title {
+      margin: 0 0 16px;
+      font-family: var(--font-kai);
+      font-size: clamp(1.95rem, 5vw, 2.4rem);
+      font-weight: 400;
+      letter-spacing: 0.28em;
+      text-indent: 0.28em;
+      color: var(--pine);
+      line-height: 1.35;
+    }
+
+    .cover-meta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-size: 12.5px;
+      letter-spacing: 0.1em;
+      color: var(--ink-muted);
+      padding: 6px 16px;
+      border-top: 1px solid var(--ink-faint);
+      border-bottom: 1px solid var(--ink-faint);
+    }
+
+    .cover-meta__sep { opacity: 0.5; }
+
+    /* 高原朝霞远山与航迹 */
+    .cover-inkwash {
+      margin: 26px auto 0;
+      width: min(100%, 356px);
+      padding: 0;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .cover-inkwash svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* 正文段落 */
+    .letter-body p {
+      margin: 0 0 var(--para-gap);
+      text-align: justify;
+      text-justify: inter-ideograph;
+      word-break: break-word;
+      overflow-wrap: break-word;
+    }
+
+    .letter-body p.salutation {
+      font-family: var(--font-kai);
+      font-size: 1.14em;
+      letter-spacing: 0.06em;
+      color: var(--pine);
+      margin-bottom: 1.9em;
+      text-align: left;
+    }
+
+    /* 微点缀①：「她经常提起你。」暖褐轻圈 + 手绘铅笔底线 */
+    .key-beat {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin: 1.55em 0 1.75em;
+    }
+
+    .letter-body p.key-beat__text {
+      margin: 0 !important;
+      font-family: var(--font-kai);
+      font-size: 1.12em;
+      letter-spacing: 0.08em;
+      color: var(--sepia);
+      text-align: left !important;
+      line-height: 1.45;
+    }
+
+    .sketch-underline {
+      width: 118px;
+      height: 9px;
+      margin-top: 3px;
+      color: var(--cinnabar);
+      opacity: 0.65;
+    }
+
+    /* 微点缀②：《爱的华尔兹》暖褐提色 + 飘浮小音符 */
+    .mark-waltz {
+      color: var(--sepia);
+      font-family: var(--font-kai);
+    }
+
+    .sketch-waltz {
+      display: flex;
+      justify-content: flex-end;
+      margin: -0.75em 0.5em 1.35em;
+      color: var(--cinnabar);
+      opacity: 0.68;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .sketch-waltz svg {
+      width: 70px;
+      height: auto;
+      transform: rotate(-6deg);
+    }
+
+    /* 微点缀③：秋茶暖褐坦诚句 */
+    .letter-body p.warm-beat {
+      font-family: var(--font-kai);
+      font-size: 1.05em;
+      color: var(--sepia);
+      letter-spacing: 0.045em;
+      margin: 1.65em 0 1.65em;
+      text-align: left;
+    }
+
+    .letter-body p.warm-beat--tight {
+      margin-top: 1.2em;
+      margin-bottom: 1.55em;
+    }
+
+    /* 金句 Tier 2：秋茶暖褐纸背引文块（关于“缺席场合里的说起”） */
+    .memory-quote {
+      position: relative;
+      margin: 1.95em 0 1.7em;
+      padding: 1.05em 1.3em 1.05em 1.45em;
+      background-color: var(--sepia-wash);
+      border-left: 2.2px solid var(--sepia);
+      border-radius: 0 4px 4px 0;
+      transition: background-color 0.38s ease, border-color 0.38s ease;
+    }
+
+    .memory-quote p {
+      margin: 0 !important;
+      font-family: var(--font-kai);
+      font-size: 1.02em;
+      line-height: 1.98;
+      color: var(--sepia);
+      letter-spacing: 0.04em;
+      text-align: left !important;
+    }
+
+    /* 金句 Tier 1：全篇镇纸金句独立笺卡（松烟青黛 + 上下细线 + 晚霞赭红大引号水印） */
+    .thesis-card {
+      position: relative;
+      margin: 2.55em 0 2.65em;
+      padding: 1.65em 1.85em 1.55em;
+      background: linear-gradient(135deg, var(--pine-wash), var(--sepia-wash));
+      border-top: 1px solid rgba(35, 78, 70, 0.30);
+      border-bottom: 1px solid rgba(35, 78, 70, 0.30);
+      border-radius: 2px;
+      transition: background 0.38s ease, border-color 0.38s ease;
+    }
+
+    html[data-theme="night"] .thesis-card {
+      border-top-color: rgba(139, 184, 174, 0.28);
+      border-bottom-color: rgba(139, 184, 174, 0.28);
+    }
+
+    .thesis-card__mark {
+      position: absolute;
+      top: 0.08em;
+      left: 0.26em;
+      font-family: var(--font-latin);
+      font-size: 4.2rem;
+      line-height: 1;
+      color: var(--cinnabar);
+      opacity: 0.16;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .thesis-card blockquote {
+      margin: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .thesis-card p {
+      margin: 0 !important;
+      font-family: var(--font-kai);
+      font-size: 1.07em;
+      line-height: 1.98;
+      color: var(--pine);
+      letter-spacing: 0.05em;
+      text-align: left !important;
+    }
+
+    .thesis-card strong {
+      font-weight: 600;
+      color: var(--pine);
+    }
+
+    /* 行内微标：「改天」晚霞赭红轻划 */
+    .mark-gaitian {
+      color: var(--cinnabar);
+      font-family: var(--font-kai);
+      padding-bottom: 1px;
+      border-bottom: 1px dashed rgba(178, 80, 58, 0.48);
+    }
+
+    /* 苍茫晴蓝居中慢镜头：“直到有一天，其中一个人真走了。” / “如今，你也走了。” */
+    .letter-body p.slate-pause {
+      font-family: var(--font-kai);
+      font-size: 1.12em;
+      letter-spacing: 0.1em;
+      color: var(--slate);
+      text-align: center !important;
+      margin: 2.35em auto 2.45em !important;
+      line-height: 1.7;
+    }
+
+    /* 尾声暖阳底光：“无论如何，很高兴这十三年在山南的日子里，有三年与你共事。” */
+    .letter-body p.sunlit-gratitude {
+      margin: 1.95em 0 2.15em !important;
+      text-align: left;
+      font-family: var(--font-kai);
+      font-size: 1.06em;
+      line-height: 2.05;
+      letter-spacing: 0.05em;
+      color: var(--pine);
+    }
+
+    .sunlit-gratitude span {
+      background: linear-gradient(to top, var(--sunlit-wash) 0%, var(--sunlit-wash) 38%, transparent 38%);
+      padding: 0.08em 0.14em;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+
+    /* 自然转折呼吸分隔 */
+    .breath-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 3.15rem 0;
+    }
+
+    .div-line {
+      width: 40px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--ink-faint), transparent);
+    }
+
+    .div-star {
+      width: 9px;
+      height: 9px;
+      color: var(--cinnabar);
+      opacity: 0.62;
+      flex-shrink: 0;
+    }
+
+    .div-courtyard {
+      width: 44px;
+      height: auto;
+      flex-shrink: 0;
+    }
+
+    /* 尾声落款与「珍重」朱印 */
+    .letter-closing {
+      margin-top: 3.1rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--ink-faint);
+    }
+
+    .closing-horizon {
+      margin: 0 auto 1.9rem;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .closing-horizon svg {
+      display: block;
+      width: 178px;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    .closing-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .letter-body p.closing-farewell {
+      margin: 0 !important;
+      font-family: var(--font-kai);
+      font-size: 1.42em;
+      letter-spacing: 0.22em;
+      text-indent: 0.22em;
+      color: var(--pine);
+      text-align: center !important;
+      line-height: 1.4;
+    }
+
+    .ink-seal {
+      width: 28px;
+      height: 28px;
+      border: 1.4px solid var(--cinnabar);
+      border-radius: 3px;
+      color: var(--cinnabar);
+      opacity: 0.80;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-kai);
+      font-size: 10.5px;
+      line-height: 1.08;
+      letter-spacing: 0;
+      user-select: none;
+      flex-shrink: 0;
+      transform: rotate(3deg);
+    }
+
+    /* 悬浮极简工具条 */
+    .floating-dock {
+      position: fixed;
+      right: 26px;
+      bottom: max(24px, env(safe-area-inset-bottom, 24px));
+      z-index: 110;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      padding: 5px 7px;
+      background: var(--dock-bg);
+      border: 1px solid var(--dock-border);
+      border-radius: 999px;
+      box-shadow: var(--dock-shadow);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: opacity 0.35s ease, transform 0.35s ease, background 0.38s ease, border-color 0.38s ease;
+    }
+
+    .floating-dock.is-subtle { opacity: 0.42; }
+    .floating-dock:hover,
+    .floating-dock:focus-within { opacity: 1; }
+
+    .dock-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-soft);
+      font-family: var(--font-kai);
+      font-size: 13px;
+      height: 36px;
+      padding: 0 10px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .dock-btn:hover {
+      background-color: var(--sepia-wash);
+      color: var(--pine);
+    }
+
+    .dock-btn svg {
+      width: 15px;
+      height: 15px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.65;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .dock-sep {
+      width: 1px;
+      height: 14px;
+      background-color: var(--ink-faint);
+      opacity: 0.7;
+    }
+
+    .dock-btn--top {
+      width: 34px;
+      padding: 0;
+    }
+    .dock-btn--top.is-hidden { display: none; }
+
+    /* 轻量状态提示 */
+    .mini-toast {
+      position: fixed;
+      left: 50%;
+      top: 28px;
+      transform: translate(-50%, -10px);
+      z-index: 160;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: var(--dock-bg);
+      border: 1px solid var(--dock-border);
+      box-shadow: var(--dock-shadow);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      font-family: var(--font-kai);
+      font-size: 12.5px;
+      letter-spacing: 0.12em;
+      color: var(--pine);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+    .mini-toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* 移动端适配 */
+    @media (max-width: 680px) {
+      html[data-size="sm"] { --font-size: 15.5px; }
+      html[data-size="md"] { --font-size: 17px; }
+      html[data-size="lg"] { --font-size: 19px; }
+
+      body { background-color: var(--bg-paper); }
+      .page-stage { padding: 0 0 94px; }
+
+      .letter-sheet {
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 44px 24px 64px;
+      }
+      .letter-sheet::before { display: none; }
+
+      .letter-cover { padding: 4px 0 24px; margin-bottom: 18px; }
+      .cover-stem { height: 24px; margin-bottom: 16px; }
+      .cover-inkwash { width: min(88vw, 326px); margin-top: 20px; }
+
+      .thesis-card {
+        padding: 1.35em 1.25em 1.25em;
+        margin: 2.1em 0 2.2em;
+      }
+      .thesis-card__mark { font-size: 3.4rem; }
+
+      .memory-quote {
+        padding: 0.95em 1.05em 0.95em 1.15em;
+        margin: 1.7em 0 1.5em;
+      }
+
+      .letter-body p.slate-pause {
+        margin: 1.95em auto 2.05em !important;
+      }
+
+      .floating-dock {
+        right: 50%;
+        transform: translateX(50%);
+        bottom: max(18px, env(safe-area-inset-bottom, 18px));
+        padding: 4px 6px;
+        gap: 2px;
+      }
+      .floating-dock.is-subtle { opacity: 0.72; }
+      .dock-btn {
+        height: 34px;
+        padding: 0 9px;
+        font-size: 12.5px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+
+    @media print {
+      .paper-grain, .reading-progress, .floating-dock, .mini-toast {
+        display: none !important;
+      }
+      body, .letter-sheet {
+        background: #FFFFFF !important;
+        color: #111111 !important;
+        box-shadow: none !important;
+        border: none !important;
+      }
+      .page-stage { padding: 0; }
+      .letter-sheet { padding: 20mm 16mm; max-width: none; }
+      .letter-sheet::before, .letter-sheet::after { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress__bar" id="progressBar"></div>
+  </div>
+
+  <main class="page-stage">
+    <article class="letter-sheet">
+      <header class="letter-cover">
+        <span class="cover-stem" aria-hidden="true"></span>
+        <p class="cover-eyebrow">山南 · 临别短札</p>
+        <h1 class="cover-title">致 严 老 师</h1>
+        <div class="cover-meta">
+          <span>约 2,166 字</span>
+          <span class="cover-meta__sep" aria-hidden="true">·</span>
+          <span>静读约 5 分钟</span>
+        </div>
+        <figure class="cover-inkwash" aria-hidden="true">
+  <svg viewBox="0 0 380 128" fill="none">
+    <defs>
+      <radialGradient id="morningSun" cx="62%" cy="36%" r="42%">
+        <stop offset="0%" stop-color="var(--sun-blush)" stop-opacity="0.34"/>
+        <stop offset="55%" stop-color="var(--warm-accent)" stop-opacity="0.11"/>
+        <stop offset="100%" stop-color="var(--warm-accent)" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="ridgeFar" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="var(--slate)" stop-opacity="0.30"/>
+        <stop offset="70%" stop-color="var(--slate)" stop-opacity="0.08"/>
+        <stop offset="100%" stop-color="var(--slate)" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="ridgeMid" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="var(--pine)" stop-opacity="0.26"/>
+        <stop offset="75%" stop-color="var(--pine)" stop-opacity="0.06"/>
+        <stop offset="100%" stop-color="var(--pine)" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="ridgeNear" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="var(--warm-accent)" stop-opacity="0.24"/>
+        <stop offset="100%" stop-color="var(--warm-accent)" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="flightArc" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0%" stop-color="var(--cinnabar)" stop-opacity="0.04"/>
+        <stop offset="45%" stop-color="var(--cinnabar)" stop-opacity="0.58"/>
+        <stop offset="100%" stop-color="var(--cinnabar)" stop-opacity="0.82"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Warm highland morning glow -->
+    <ellipse cx="222" cy="54" rx="146" ry="50" fill="url(#morningSun)"/>
+    <circle cx="242" cy="44" r="14" fill="var(--sun-blush)" opacity="0.24"/>
+
+    <!-- Far snow-dusted ridge -->
+    <path d="M22 102 C58 84, 88 52, 128 46 C156 42, 174 60, 206 48 C238 36, 266 49, 302 68 C324 79, 342 90, 358 102 Z" fill="url(#ridgeFar)"/>
+    <path d="M28 98 C62 82, 90 52, 128 46 C156 42, 174 60, 206 48 C238 36, 266 49, 302 68 C322 78, 338 88, 354 98" stroke="var(--slate)" stroke-width="1.0" stroke-linecap="round" opacity="0.52"/>
+    <!-- Faint sunlit snow crease on peak -->
+    <path d="M128 46 C135 54, 140 60, 149 65 M206 48 C214 55, 222 60, 232 63" stroke="var(--bg-paper)" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Mid pine-ink ridge -->
+    <path d="M14 108 C48 92, 76 78, 114 71 C146 65, 170 81, 204 75 C238 69, 268 61, 304 79 C328 91, 346 99, 366 108 Z" fill="url(#ridgeMid)"/>
+    <path d="M18 106 C50 91, 78 78, 114 71 C146 65, 170 81, 204 75 C238 69, 268 61, 304 79 C326 90, 344 98, 362 106" stroke="var(--pine)" stroke-width="1.08" stroke-linecap="round" opacity="0.52"/>
+
+    <!-- Warm ochre valley & winding highland road -->
+    <path d="M46 112 C104 99, 158 94, 216 98 C264 101, 300 105, 334 112 Z" fill="url(#ridgeNear)"/>
+    <path d="M142 111 C164 104, 181 99, 177 94 C173 89, 192 86, 206 83" stroke="var(--sepia)" stroke-width="1.1" stroke-linecap="round" opacity="0.56"/>
+
+    <!-- Delicate ascending flight trajectory into clear sky -->
+    <path d="M174 68 C212 49, 252 33, 298 22" stroke="url(#flightArc)" stroke-width="1.15" stroke-dasharray="2.6 4.2" stroke-linecap="round"/>
+    <path d="M302 21 L311 18.2 L305.6 24.4 L304.6 22 Z" fill="var(--cinnabar)" opacity="0.80"/>
+    <path d="M302 21 L311 18.2" stroke="var(--cinnabar)" stroke-width="0.95" stroke-linecap="round" opacity="0.88"/>
+
+    <!-- Ground horizon whisper -->
+    <path d="M50 113 C136 111.5, 244 111.5, 330 113" stroke="var(--ink-muted)" stroke-width="0.7" stroke-linecap="round" opacity="0.28"/>
+  </svg>
+</figure>
+      </header>
+
+      <div class="letter-body">
+      <p class="salutation">严老师，想来这会儿，你已经在去机场的路上了。</p>
+      <p>有几句话，想来想去，还是觉得应该在你离开山南之前，私下跟你说一说。</p>
+      <p>这几天，看你陆陆续续约了那么多同事、朋友吃饭，甚至连我们以前共同的同事都约了，偏偏一次都没有叫过我。坦白讲，多少还是有那么一点点不爽的。哈哈。</p>
+      <p>期间我有过一个猜测，不知道是不是和索央有那么一点关系。尤其是那天在餐厅碰到我们以后，你会不会觉得，我喜欢她，或者，她喜欢我。</p>
+      <p>当然，也有可能完全是我自作多情了。</p>
+      <p>我喜不喜欢她，严老师，你是个很聪明的人，想必心里早已有了自己的判断。我承认或者否认，恐怕也改变不了多少。</p>
+      <p>不过，另外一个问题，我倒是可以很明确地告诉你。</p>
+      <p>她，不喜欢我。这点自知之明，我还是有的。哈哈。</p>
+      <p>说起这个，倒是有些事情，我想我可能比你更有发言权。</p>
+      <p>你在场的时候，索央是怎样对待你的，你自然比我清楚。可你不在场的时候，索央是怎样向别人提起你的，这一点，你就未必全部知道了。</p>
+      <div class="key-beat"><p class="key-beat__text">她经常提起你。</p><svg class="sketch-underline" viewBox="0 0 132 10" fill="none" aria-hidden="true">
+  <path d="M2 6.5 C34 2.5, 86 2.2, 130 5.4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M22 8.8 C56 6.4, 92 6.2, 118 7.6" stroke="currentColor" stroke-width="0.95" stroke-linecap="round" opacity="0.58"/>
+</svg></div>
+      <p>经常到什么程度呢？有时候，我们闲聊着一些原本与你毫不相干的事情，聊着聊着，竟也能转为听她说严老师如何如何。</p>
+      <p>你们一起跳的那个<span class="mark-waltz">《爱的华尔兹》</span>，我都听她念过好几遍了，说实话我有点听腻了。还有你给她带过的礼物，平日里给予她的那些关心，诸如此类的事情，她都讲起过，不止一次。</p>
+      <div class="sketch-waltz" aria-hidden="true">
+  <svg viewBox="0 0 104 38" fill="none">
+    <g stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 27 L20 11 C24 14.5, 28 13.5, 31 12"/>
+      <path d="M46 30 L49 10 L68 6 L65 25"/>
+      <path d="M49 15 L67 11"/>
+      <path d="M84 22 L82 9 C85 12, 89 11.5, 92 10.5"/>
+      <path d="M8 17 C12 14, 14 14, 16 15" opacity="0.45" stroke-width="1.1"/>
+      <path d="M94 17 C97 15, 99 14.5, 102 15" opacity="0.45" stroke-width="1.1"/>
+    </g>
+    <g fill="currentColor">
+      <ellipse cx="18.3" cy="27.5" rx="3.9" ry="2.6" transform="rotate(-18 18.3 27.5)"/>
+      <ellipse cx="42.7" cy="30.5" rx="3.9" ry="2.6" transform="rotate(-18 42.7 30.5)"/>
+      <ellipse cx="61.7" cy="25.5" rx="3.9" ry="2.6" transform="rotate(-18 61.7 25.5)"/>
+      <ellipse cx="80.6" cy="22.5" rx="3.4" ry="2.3" transform="rotate(-18 80.6 22.5)"/>
+    </g>
+  </svg>
+</div>
+      <p>特别有意思的是，她提起你时，眉眼之间流露出来的那种开心、欣赏，甚至还有一点掩饰不住的得意和自豪，我都能够很清楚地感受到的。</p>
+      <p>她当然欣赏优秀的人，但我发现，她大概也颇为欣赏自己那份能够发现并欣赏他人优秀的眼光。毕竟，她夸一个人，经常夸着夸着，最后总能顺带着把自己也夸上一遍。哈哈。</p>
+      <p>她有她自己的骄傲、坚持和执拗。我发现，她可以很在意一个人，同时又很坚定地不去做一件自己不愿意做的事情。哪怕可能还是蛮正常的一些事，顺理成章那种事。就像叫她吃饭。</p>
+      <p>有几次加班，我饿了，觉得可以先吃个饭，于是问她要不一起，她回答相当生硬，一点面子不给，甚至都不想浪费时间说个理由——不去，你自己去吧。后面我也懒得再问。</p>
+      <p>她这种性格，有时候是让人有点无可奈何。可转念一想，倘若她轻易就能因为别人的意愿而改变自己，恐怕也就少了许多我们所欣赏的、独属于她的东西。</p>
+      <p>这些，想必你比我更早领教，也比我更有体会。</p>
+      <p class="warm-beat">说实话，有些时候，我还真挺羡慕你的。</p>
+      <p>尤其是那天在餐厅碰到我们，你说有些尴尬。但实际上是蛮有趣的。那天，你确实碰上索央和我一起吃饭。只是你没有看到的是，另外的一些时候，即便坐在她对面，她兴高采烈地说起的人，还是你。</p>
+      <p>只不过，我所羡慕的那些东西，在你坐在她面前时，未必有机会亲眼见到。</p>
+      <p>我说这些，倒也无意于替自己辩解什么。直白地说，我和她确实因为最近工作走得比较近，这些都是事实，我不否认。</p>
+      <blockquote class="memory-quote"><p>只是觉得，人与人之间有一件颇为遗憾的事情。我们能够知道一个人在自己面前说过多少喜欢、欣赏和珍重的话，却很少有机会知道，在自己缺席的那些场合里，那个人又曾怎样向别人说起自己。</p></blockquote>
+      <p class="warm-beat warm-beat--tight">我恰好知道一点这些。</p>
+      <p>如今你就要离开山南了，所以我想，这些事情，应该让你也知道。</p>
+      <div class="breath-divider" role="separator" aria-hidden="true">
+  <span class="div-line"></span>
+  <svg class="div-star" viewBox="0 0 16 16" fill="currentColor">
+    <path d="M8 1C8.6 6.2 9.8 7.4 15 8C9.8 8.6 8.6 9.8 8 15C7.4 9.8 6.2 8.6 1 8C6.2 7.4 7.4 6.2 8 1Z"/>
+  </svg>
+  <span class="div-line"></span>
+</div>
+      <p>另外，说起来还有一件事情，我倒确实应该向你道个歉。</p>
+      <p>刚刚还在埋怨你没有邀请我，转念一想，你不邀请我，我难道就不能主动邀请你吗？明知道你马上要走了，竟然也没有主动约你出来小聚一次。</p>
+      <p>我确实不大热衷于这样的场合，也不太擅长以这样的方式表达对一个人的珍重。但我想，我大概也犯了一个自己刚刚才试图替别人解释的错误。总以为自己心里有的那份在意，即便不曾表达，对方也理所当然地应该知道。</p>
+      <figure class="thesis-card">
+        <span class="thesis-card__mark" aria-hidden="true">“</span>
+        <blockquote><p><strong>我们总是渴望别人能够透过自己的行为，理解自己未曾表达的情谊，却又常常只能通过别人的行为，去判断别人对自己的情谊。</strong></p></blockquote>
+      </figure>
+      <p>所以，趁着今天这个机会，还是想告诉你，欢送会上讲的那些话，确实都是我的心里话。</p>
+      <div class="breath-divider breath-divider--courtyard" role="separator" aria-hidden="true">
+  <span class="div-line"></span>
+  <svg class="div-courtyard" viewBox="0 0 46 22" fill="none">
+    <path d="M5 18 H41" stroke="var(--ink-muted)" stroke-width="0.9" stroke-linecap="round" opacity="0.5"/>
+    <path d="M10 18 V9.5 L23 4.5 L36 9.5 V18" stroke="var(--pine)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+    <path d="M7 10.6 L23 4.2 L39 10.6" stroke="var(--sepia)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <rect x="16.5" y="12" width="4.5" height="4.2" rx="0.6" stroke="var(--cinnabar)" stroke-width="0.95" opacity="0.78"/>
+    <rect x="25" y="12" width="4.5" height="4.2" rx="0.6" stroke="var(--cinnabar)" stroke-width="0.95" opacity="0.78"/>
+  </svg>
+  <span class="div-line"></span>
+</div>
+      <p>不知道你还记不记得，你刚来旅发的时候，我们还在以前那个院子里。那时候，往那栋楼里一站，前后左右，上上下下，几乎都是我熟悉的人。</p>
+      <p>如今再回头看看，当时在身边的那些人，也没有几个还在身边了。</p>
+      <p>你就要走了这件事，让我意识到这挺奇怪的。</p>
+      <p>大家还在一起的时候，似乎也没有觉得彼此的存在有多么特别。每天上班下班，见面打个招呼，偶尔串串办公室，聊几句工作，扯几句闲谝。有时候各忙各的，好几天说不上几句话，也挺正常。</p>
+      <p>反正都觉得今天没有说完的事情，明天再说也行。今天没一起吃饭，没事儿啊，改天也可以吃。后来才发现，人与人之间许多未能兑现的<span class="mark-gaitian">「改天」</span>，好像也没有发生什么特别的事情。</p>
+      <p class="slate-pause">直到有一天，其中一个人真走了。</p>
+      <p>我大概终究还是个孤独的旅人。独身一人在异乡，年岁渐长，越来越有些难以接受熟识的人的离去。因为每走一个，便意味着在这个地方，我又少了一个可以分享些什么的人。</p>
+      <p>而且，有些事情，例如吐槽老顾，往后即便想要再与别人分享，也得先花上好长一段时间，向他解释事情的来龙去脉，解释当时有哪些人，发生过些什么，为什么他值得吐槽。</p>
+      <p>倘若你还在，可能就提一下这个名字，彼此就能会心一笑。大约就是这样。</p>
+      <p>可能，我舍不得的，也还有上面说到这些乱七八糟的东西。</p>
+      <p>不知道你能不能理解这种感受。</p>
+      <p class="slate-pause">如今，你也走了。</p>
+      <p>所以，尽管我真心替你能够回家感到高兴，却也实实在在地有些舍不得你，不爽可能有点不爽，但欢送会上的话，真是发自内心的。</p>
+      <p>此去山高水远，或许还有许多见面的机会，或许就此一别，也不知道何年何月才能重逢。</p>
+      <p class="sunlit-gratitude"><span>无论如何，很高兴这十三年在山南的日子里，有三年与你共事。</span></p>
+      <footer class="letter-closing">
+        <div class="closing-horizon" aria-hidden="true">
+  <svg viewBox="0 0 196 30" fill="none">
+    <path d="M14 24 C46 23, 66 13, 88 10.5 C103 8.8, 116 16, 134 14.5 C152 13, 166 20, 182 24" stroke="var(--slate)" stroke-width="1.05" stroke-linecap="round" opacity="0.46"/>
+    <path d="M104 11.5 C124 6.5, 144 4.4, 162 3.8" stroke="var(--cinnabar)" stroke-width="0.95" stroke-dasharray="2.2 3.8" stroke-linecap="round" opacity="0.58"/>
+    <circle cx="166.5" cy="3.6" r="1.6" fill="var(--cinnabar)" opacity="0.74"/>
+  </svg>
+</div>
+        <div class="closing-row">
+          <p class="closing-farewell">严老师，珍重。</p>
+          <div class="ink-seal" aria-hidden="true" title="珍重">
+            <span>珍</span><span>重</span>
+          </div>
+        </div>
+      </footer>
+      </div>
+    </article>
+  </main>
+
+  <!-- 悬浮极简工具条 -->
+  <nav class="floating-dock" id="floatingDock" aria-label="阅读工具">
+    <button type="button" class="dock-btn" id="fontToggleBtn" title="切换文楷 / 宋体">
+      <span id="fontLabel">文楷</span>
+    </button>
+
+    <span class="dock-sep" aria-hidden="true"></span>
+
+    <button type="button" class="dock-btn" id="sizeToggleBtn" title="切换字号">
+      <span style="font-family: var(--font-latin); font-size: 13.5px;">Aa</span>
+    </button>
+
+    <span class="dock-sep" aria-hidden="true"></span>
+
+    <button type="button" class="dock-btn" id="themeToggleBtn" title="切换午后纸感 / 深夜暖灯">
+      <svg id="iconMoon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+      </svg>
+      <svg id="iconSun" viewBox="0 0 24 24" aria-hidden="true" style="display:none;">
+        <circle cx="12" cy="12" r="4"></circle>
+        <line x1="12" y1="2" x2="12" y2="5"></line>
+        <line x1="12" y1="19" x2="12" y2="22"></line>
+        <line x1="4.93" y1="4.93" x2="7.05" y2="7.05"></line>
+        <line x1="16.95" y1="16.95" x2="19.07" y2="19.07"></line>
+        <line x1="2" y1="12" x2="5" y2="12"></line>
+        <line x1="19" y1="12" x2="22" y2="12"></line>
+        <line x1="4.93" y1="19.07" x2="7.05" y2="16.95"></line>
+        <line x1="16.95" y1="7.05" x2="19.07" y2="4.93"></line>
+      </svg>
+      <span id="themeLabel">深夜</span>
+    </button>
+
+    <button type="button" class="dock-btn dock-btn--top is-hidden" id="topBtn" aria-label="回到顶部" title="回到顶部">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+  </nav>
+
+  <div class="mini-toast" id="miniToast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var STORAGE_THEME = 'letter_yan_theme';
+      var STORAGE_SIZE = 'letter_yan_size';
+      var STORAGE_FONT = 'letter_yan_font';
+
+      var root = document.documentElement;
+      var progressBar = document.getElementById('progressBar');
+      var floatingDock = document.getElementById('floatingDock');
+      var topBtn = document.getElementById('topBtn');
+      var fontToggleBtn = document.getElementById('fontToggleBtn');
+      var fontLabel = document.getElementById('fontLabel');
+      var sizeToggleBtn = document.getElementById('sizeToggleBtn');
+      var themeToggleBtn = document.getElementById('themeToggleBtn');
+      var themeLabel = document.getElementById('themeLabel');
+      var iconMoon = document.getElementById('iconMoon');
+      var iconSun = document.getElementById('iconSun');
+      var miniToast = document.getElementById('miniToast');
+
+      var lastScrollY = window.scrollY || 0;
+      var toastTimer = null;
+      var ticking = false;
+
+      function showMiniToast(msg) {
+        miniToast.textContent = msg;
+        miniToast.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          miniToast.classList.remove('is-visible');
+        }, 1600);
+      }
+
+      function ensureSongFont() {
+        if (!document.getElementById('noto-serif-link')) {
+          var l = document.createElement('link');
+          l.rel = 'stylesheet';
+          l.id = 'noto-serif-link';
+          l.href = 'https://fonts.loli.net/css2?family=Noto+Serif+SC:wght@400;600&display=swap';
+          document.head.appendChild(l);
+        }
+      }
+
+      function syncFontUI() {
+        var isSong = root.getAttribute('data-font') === 'song';
+        fontLabel.textContent = isSong ? '宋体' : '文楷';
+      }
+      syncFontUI();
+
+      fontToggleBtn.addEventListener('click', function () {
+        var next = root.getAttribute('data-font') === 'song' ? 'kai' : 'song';
+        if (next === 'song') ensureSongFont();
+        root.setAttribute('data-font', next);
+        try { localStorage.setItem(STORAGE_FONT, next); } catch (e) {}
+        syncFontUI();
+        showMiniToast(next === 'song' ? '正文 · 思源宋体（金句仍为文楷）' : '全篇 · 霞鹜文楷');
+      });
+
+      function syncThemeUI() {
+        var isNight = root.getAttribute('data-theme') === 'night';
+        iconMoon.style.display = isNight ? 'none' : 'block';
+        iconSun.style.display = isNight ? 'block' : 'none';
+        themeLabel.textContent = isNight ? '午后' : '深夜';
+      }
+      syncThemeUI();
+
+      themeToggleBtn.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'night' ? 'day' : 'night';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem(STORAGE_THEME, next); } catch (e) {}
+        syncThemeUI();
+        showMiniToast(next === 'night' ? '深夜暖灯' : '午后纸感');
+      });
+
+      var sizeOrder = ['sm', 'md', 'lg'];
+      var sizeNames = { sm: '字号 · 清雅', md: '字号 · 适中', lg: '字号 · 宽舒' };
+      sizeToggleBtn.addEventListener('click', function () {
+        var cur = root.getAttribute('data-size') || 'md';
+        var idx = sizeOrder.indexOf(cur);
+        var next = sizeOrder[(idx + 1) % sizeOrder.length];
+        root.setAttribute('data-size', next);
+        try { localStorage.setItem(STORAGE_SIZE, next); } catch (e) {}
+        showMiniToast(sizeNames[next]);
+      });
+
+      topBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      function updateScroll() {
+        var scrollY = window.scrollY || window.pageYOffset || 0;
+        var docHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        var ratio = Math.min(1, Math.max(0, scrollY / docHeight));
+        progressBar.style.width = (ratio * 100).toFixed(2) + '%';
+
+        var scrollingDown = scrollY > lastScrollY + 4;
+        var scrollingUp = scrollY < lastScrollY - 4;
+        if (scrollingDown && scrollY > 180 && ratio < 0.96) {
+          floatingDock.classList.add('is-subtle');
+        } else if (scrollingUp || scrollY <= 180 || ratio >= 0.96) {
+          floatingDock.classList.remove('is-subtle');
+        }
+
+        topBtn.classList.toggle('is-hidden', scrollY < 320);
+        lastScrollY = scrollY;
+        ticking = false;
+      }
+
+      window.addEventListener('scroll', function () {
+        if (!ticking) {
+          window.requestAnimationFrame(updateScroll);
+          ticking = true;
+        }
+      }, { passive: true });
+
+      updateScroll();
+    })();
+  </script>
+</body>
+</html>
